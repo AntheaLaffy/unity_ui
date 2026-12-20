@@ -1,5 +1,7 @@
 # ASMUI · Unity 编辑器界面
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 用 x86-64 ASM 渲染 Unity 编辑器风格的桌面界面。当前 v0.21 的目标是深色编辑器：层级、场景 / 游戏、检查器、项目 / 控制台、工具栏与菜单。默认简体中文，使用本机的 **LXGW WenKai / 霞鹜文楷**，可即时切换 English。
 
 ![中文编辑器预览](artifacts/2026-09-25-editor/editor-zh.png)
@@ -64,3 +66,7 @@ make verify                         # 编辑器与既有渲染核心回归
 无桌面时可以执行 `editor-demo` 和 `editor-visual-check`，仍然需要可用的 Vulkan 驱动。
 
 多语言设计、字体选择与扩展步骤见 [多语言 UI 方案](docs/LOCALIZATION.md)。视觉参照、验证范围及 ASM/C 边界见 [编辑器实现说明](docs/EDITOR_UI.md)；本轮证据见 [验证记录](artifacts/2026-09-25-editor/REPORT.md)。旧音游场景仍保留为渲染回归样例，运行 `make song-select-demo` 或 `make song-select-sdl-demo`，开发记录见 [历史版本](docs/HISTORY.md)。
+
+## 许可证
+
+本项目采用 **MIT + NO CLAUDE License (MITNC-1.0)** 许可，详见 [LICENSE](LICENSE)。
